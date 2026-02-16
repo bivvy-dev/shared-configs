@@ -1,0 +1,20 @@
+app_name: "Shared Base"
+
+steps:
+  check_git:
+    title: "Check Git"
+    command: "git --version"
+    completed_check:
+      type: command_succeeds
+      command: "git --version"
+
+  check_curl:
+    title: "Check cURL"
+    command: "curl --version"
+    completed_check:
+      type: command_succeeds
+      command: "curl --version"
+
+workflows:
+  default:
+    steps: [check_git, check_curl]
