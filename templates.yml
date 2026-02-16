@@ -1,0 +1,14 @@
+- name: custom-check
+  description: "A custom check template from the shared config repo"
+  category: tools
+  step:
+    command: "echo 'Custom check from remote template'"
+    completed_check:
+      type: command_succeeds
+      command: "echo 'Custom check from remote template'"
+
+- name: remote-hello
+  description: "A hello world template served remotely"
+  category: tools
+  step:
+    command: "echo 'Hello from remote template!'"
