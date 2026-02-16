@@ -15,6 +15,13 @@ steps:
       type: command_succeeds
       command: "curl --version"
 
+  check_make:
+    title: "Check Make"
+    command: "make --version"
+    completed_check:
+      type: command_succeeds
+      command: "make --version"
+
 workflows:
   default:
-    steps: [check_git, check_curl]
+    steps: [check_git, check_curl, check_make]
